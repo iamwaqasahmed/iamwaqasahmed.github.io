@@ -3,30 +3,79 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>iamwaqasahmed</title>
-    <style>
-      :root {
-        color-scheme: light dark;
-        font-family: Georgia, "Times New Roman", serif;
-      }
-
-      body {
-        margin: 0;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        background: Canvas;
-        color: CanvasText;
-      }
-
-      h1 {
-        margin: 0;
-        font-weight: 400;
-        letter-spacing: 0.02em;
-      }
-    </style>
+    <title>Self-paced FDE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=IBM+Plex+Mono:wght@400&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/site.css" />
   </head>
-  <body>
-    <h1>Hello world</h1>
+  <body data-page="home">
+    <main class="wrap">
+      <section class="hero">
+        <p class="kicker">Forward Deployed Engineering</p>
+        <h1>A self-paced rehearsal for one AI engagement.</h1>
+        <p class="lede">
+          You design, build, deploy, and harden an assistant for patient access
+          at the Al-Waha Health Cluster. Four modules. Twenty lessons. Your own
+          pace. No classroom clock.
+        </p>
+        <div class="actions">
+          <a class="btn" href="start.html">Start here</a>
+          <a class="btn secondary" href="path.html">See the twenty lessons</a>
+        </div>
+      </section>
+
+      <h2>What this is</h2>
+      <p>
+        FDE is implementation work: discovery, a defensible approach, a system
+        that can live in a cluster, honest answers, and a proposal you can
+        stand behind. The rehearsal client is fictional. Laws in the case are
+        analogues. Nothing here is a real patient record.
+      </p>
+      <p>
+        This site is the campus. The work happens in the course repository:
+        chapters, packets, <code>work/</code>, and the checks. Finish a
+        lesson’s checks before you open the next lesson.
+      </p>
+
+      <h2>The four modules</h2>
+      <div class="grid">
+        <a class="card" href="modules/01.html">
+          <span class="meta">Module 1</span>
+          <h3>Prove the approach</h3>
+          <p>
+            An access request, an approach, intake, an agent, and a readout you
+            can defend.
+          </p>
+        </a>
+        <a class="card" href="modules/02.html">
+          <span class="meta">Module 2</span>
+          <h3>Put it in the cluster</h3>
+          <p>
+            Sign-in, feeds, tests, a private-cloud URL, and the Ain change.
+          </p>
+        </a>
+        <a class="card" href="modules/03.html">
+          <span class="meta">Module 3</span>
+          <h3>Make the answers honest</h3>
+          <p>
+            Honest labels, a registered adapter, citations, a measurement, and
+            requirements.
+          </p>
+        </a>
+        <a class="card" href="modules/04.html">
+          <span class="meta">Module 4</span>
+          <h3>Run it</h3>
+          <p>
+            Guardrails, an incident, a surge plan, a site drill, and a
+            proposal.
+          </p>
+        </a>
+      </div>
+    </main>
+    <script src="assets/js/site.js"></script>
   </body>
 </html>

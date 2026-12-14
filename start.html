@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Start — Self-paced FDE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=IBM+Plex+Mono:wght@400&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/site.css" />
+  </head>
+  <body data-page="start">
+    <main class="wrap">
+      <section class="hero">
+        <p class="kicker">Lesson 1 is waiting in the repo</p>
+        <h1>Start the course on your machine.</h1>
+        <p class="lede">
+          Read this page once. Then clone the files and open Module 1, Lesson 1
+          — Arrival. The website does not run the checks. The repository does.
+        </p>
+      </section>
+
+      <h2>What you need</h2>
+      <ul class="plain">
+        <li>Working English for technical pages.</li>
+        <li>
+          Some familiarity with programming, databases, APIs, cloud, or machine
+          learning. Not every person needs all of those.
+        </li>
+        <li>
+          Python 3.12 or newer. Lesson 1, chapter 01 checks this and tells you
+          how to install it.
+        </li>
+        <li>
+          A text editor that shows the file itself, not only a preview, plus a
+          terminal.
+        </li>
+      </ul>
+
+      <h2>Do this in order</h2>
+      <ol class="steps">
+        <li>
+          Clone
+          <a href="https://github.com/iamwaqasahmed/FDE-AI-Screening-Platform"
+            >FDE-AI-Screening-Platform</a
+          >.
+        </li>
+        <li>
+          Open
+          <code>learning/README.md</code>
+          once. It is the module list. It does not replace the chapters.
+        </li>
+        <li>
+          Open
+          <code>Module 01/Lesson 01/Student_Copy/README.md</code>.
+        </li>
+        <li>
+          Read <code>00-background.md</code> before any command. Then follow the
+          numbered chapters. Finish a chapter before you open the next one.
+        </li>
+        <li>
+          When that lesson’s checks have passed, its finish chapter names the
+          next folder. Do not skip ahead of that chapter.
+        </li>
+      </ol>
+      <p>
+        <a class="btn" id="open-lesson-1" href="#">Open Lesson 1 on GitHub</a>
+      </p>
+
+      <h2>How a lesson is shaped</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Piece</th>
+            <th>What it is</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>Student_Copy</code></td>
+            <td>The lesson. Start here.</td>
+          </tr>
+          <tr>
+            <td>Numbered chapters</td>
+            <td>Read from 00 upward.</td>
+          </tr>
+          <tr>
+            <td><code>packet/</code></td>
+            <td>Files a chapter tells you to open. Not a second lesson.</td>
+          </tr>
+          <tr>
+            <td><code>work/</code></td>
+            <td>The folder you fill in. The checks read it.</td>
+          </tr>
+          <tr>
+            <td><code>Solution_Copy</code></td>
+            <td>
+              Closed until that lesson’s finish chapter says the checks have
+              passed.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Leave these closed</h2>
+      <ul class="plain">
+        <li><code>Solution_Copy</code> until the finish chapter says so.</li>
+        <li>
+          <code>problem_simulation/build</code>,
+          <code>course_design/</code>,
+          <code>problem_simulation/design</code>, and
+          <code>instructional/</code>.
+        </li>
+      </ul>
+      <p class="muted">
+        Opening the design or the solution early skips the discovery the course
+        is built to teach.
+      </p>
+    </main>
+    <script src="assets/js/site.js"></script>
+    <script>
+      document.getElementById("open-lesson-1").href = FDE.studentCopy(1, 1);
+    </script>
+  </body>
+</html>
